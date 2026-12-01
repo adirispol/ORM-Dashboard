@@ -1,6 +1,6 @@
 {
-  "crawl_time": "2026-11-30T10:23:51.162779+00:00",
-  "total_social": 34,
+  "crawl_time": "2026-12-01T17:57:43.266455+00:00",
+  "total_social": 68,
   "total_mentions": 0,
   "impression_formulas": {
     "linkedin": "reactions × 80  [Polaris formula: LinkedIn hides real impressions]",
@@ -122,81 +122,81 @@
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:\"Polaris School of Techno",
       "status": "SUCCEEDED",
-      "run_id": "Oo1mscChh2h4ZrL2W",
+      "run_id": "pTZHPBB5QgjDjdkjP",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/Oo1mscChh2h4ZrL2W"
+      "run_url": "https://console.apify.com/actors/runs/pTZHPBB5QgjDjdkjP"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#polariscampus OR @polari",
       "status": "SUCCEEDED",
-      "run_id": "qo7ORgRJD93HOZ3sv",
+      "run_id": "d1upza1D1jnHiq80t",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/qo7ORgRJD93HOZ3sv"
+      "run_url": "https://console.apify.com/actors/runs/d1upza1D1jnHiq80t"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#VibeCon OR #VibeCon2025 ",
       "status": "SUCCEEDED",
-      "run_id": "GJKaPQGoichgV67Pv",
+      "run_id": "u2PhV9j3gxX78F1q8",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/GJKaPQGoichgV67Pv"
+      "run_url": "https://console.apify.com/actors/runs/u2PhV9j3gxX78F1q8"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:Agentathon Polaris OR Lyz",
       "status": "SUCCEEDED",
-      "run_id": "Ncn4ZDEB0u5E5sbmI",
-      "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/Ncn4ZDEB0u5E5sbmI"
+      "run_id": "F9ZXDCbXB7LPSKEu1",
+      "items_raw": 4,
+      "run_url": "https://console.apify.com/actors/runs/F9ZXDCbXB7LPSKEu1"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:GSoC 2025 Polaris",
       "status": "SUCCEEDED",
-      "run_id": "RXCghHussK89JY3az",
-      "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/RXCghHussK89JY3az"
+      "run_id": "Q3sEBZ6kJ7wlkPhV9",
+      "items_raw": 1,
+      "run_url": "https://console.apify.com/actors/runs/Q3sEBZ6kJ7wlkPhV9"
     },
     {
       "actor": "apify~instagram-scraper",
       "label": "Instagram",
       "status": "SUCCEEDED",
-      "run_id": "trv80I1e5MUoDyPPm",
+      "run_id": "7DeiFeHApbbp5Ww05",
       "items_raw": 33,
-      "run_url": "https://console.apify.com/actors/runs/trv80I1e5MUoDyPPm"
+      "run_url": "https://console.apify.com/actors/runs/7DeiFeHApbbp5Ww05"
     },
     {
       "actor": "apify~facebook-pages-scraper",
       "label": "Facebook",
       "status": "SUCCEEDED",
-      "run_id": "H62SlNCDi8Me7qcSY",
+      "run_id": "JyatuSeTcG1n2Bd2i",
       "items_raw": 1,
-      "run_url": "https://console.apify.com/actors/runs/H62SlNCDi8Me7qcSY"
+      "run_url": "https://console.apify.com/actors/runs/JyatuSeTcG1n2Bd2i"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:Polaris School of Technol",
       "status": "SUCCEEDED",
-      "run_id": "5ivKb2GX3hz0zucB3",
+      "run_id": "zpiv7WIsw8erdlyvZ",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/5ivKb2GX3hz0zucB3"
+      "run_url": "https://console.apify.com/actors/runs/zpiv7WIsw8erdlyvZ"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:PST Bangalore Polaris",
       "status": "SUCCEEDED",
-      "run_id": "RLI4D9byyzsZxOv1y",
+      "run_id": "DtfApLq5pe1PgBGzK",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/RLI4D9byyzsZxOv1y"
+      "run_url": "https://console.apify.com/actors/runs/DtfApLq5pe1PgBGzK"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:VibeCon Polaris",
       "status": "SUCCEEDED",
-      "run_id": "IbE7RhaQ4EFx3W9s9",
+      "run_id": "WR1DSRgrh0dAA5Ha9",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/IbE7RhaQ4EFx3W9s9"
+      "run_url": "https://console.apify.com/actors/runs/WR1DSRgrh0dAA5Ha9"
     },
     {
       "actor": "apify~quora-scraper",

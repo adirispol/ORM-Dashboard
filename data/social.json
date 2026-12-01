@@ -2,20 +2,38 @@
   {
     "platform": "instagram",
     "author": "polariscampus",
+    "text": "Comment for link 🔗 \nWhat if finding your next favourite outfit was as easy as finding your next match? 💅🏻\n\nMeet Saksham, a Polaris student who decided that online shopping needed a serious upgrade.\n\nHis solution? Stylo - a dating-app-inspired fashion discovery platform where you swipe through outfits, save your favourites, and discover clothes that actually match your personal style.\n\nThe more you swipe, the better Stylo understands your fashion preferences. No endless scrolling across shopping apps. No random recommendations. Just a smarter way to find your next favourite fit.\n\nFrom identifying a problem we all relate to, to building a tech-powered solution around it, this is what student innovation looks like.\n\nLess scrolling. More styling. More building.\n\n[Polaris School of Technology, student startup, student innovation, Stylo app, fashion technology, fashion tech startup, Al fashion recommendations, personalised fashion, fashion discovery app, online shopping, smart shopping, fash",
+    "url": "https://www.instagram.com/p/DgZ_3A1JT8Y/",
+    "date": "2026-12-01T12:42:17+00:00",
+    "likes": -1,
+    "comments": 11,
+    "reposts": 0,
+    "impressions": 2435,
+    "impressions_type": "real_instagram_video_views",
+    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": "Upgrad",
+    "scraped_at": "2026-12-01T17:55:10.637583+00:00"
+  },
+  {
+    "platform": "instagram",
+    "author": "polariscampus",
     "text": "Learning is one thing. Being able to put that learning to work is a whole different game...\n\nAnd that’s the difference parents are noticing at Polaris.\n\nFrom industry-relevant programming and practical assignments to professional guidance and hands-on execution, the focus is on helping students build skills they can actually use in their careers, workplaces, or even their own startups.\n\nBecause a degree should be more than just theoretical knowledge and completed assignments. It should prepare you to step out and deliver.\n\nWe’re glad to have parents recognise and appreciate this approach to learning.\n\n[Polaris School of Technology, parent testimonials, industry ready education, skill based learning, practical learning, hands-on education, experiential learning, engineering education, technology college in Bangalore, computer science education, programming skills, industry relevant curriculum, professional development, career readiness, startup skills, student entrepreneurship, real wor",
     "url": "https://www.instagram.com/p/DgWoOY0pCLT/",
     "date": "2026-11-30T05:17:33+00:00",
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 1488,
+    "impressions": 2838,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703127+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637708+00:00"
   },
   {
     "platform": "instagram",
@@ -33,7 +51,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703850+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638361+00:00"
   },
   {
     "platform": "instagram",
@@ -44,14 +62,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 1761,
+    "impressions": 1842,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703280+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637930+00:00"
   },
   {
     "platform": "instagram",
@@ -69,7 +87,82 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.702873+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636595+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "aryanghosh01",
+      "url": "https://x.com/aryanghosh01",
+      "twitterUrl": "https://twitter.com/aryanghosh01",
+      "id": "1816568712062992385",
+      "name": "Aryan Ghosh | AI & Start-ups",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1850607013749006336/nZgbq8ss_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1816568712062992385/1781512828",
+      "description": "Building products, communities & global opportunities for ambitious builders.\nInitiative Lead @buildinai4india · Founder @meranivas",
+      "location": "Metaverse",
+      "followers": 905,
+      "following": 5454,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Thu Jul 25 20:18:43 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "instagram.com/aryanlabs",
+              "expanded_url": "https://www.instagram.com/aryanlabs",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/HA2LSqsNPH"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 8951,
+      "isTranslator": false,
+      "mediaCount": 87,
+      "statusesCount": 466,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2106605319417655685"
+      ],
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 958,
+            "name": "Girişimci"
+          }
+        ],
+        "professional_type": "Creator",
+        "rest_id": "2106931915534258641"
+      }
+    },
+    "text": "Today here at Polaris School of Technology @PolarisCampus \n\n@abdullah1shahid & @kafeel001khan organising this, and I’m planning to drop by, say hi and meet some amazing builders.\n\nif you’re nearby, lets catch up\n\nSee you there 🤝",
+    "url": "https://x.com/aryanghosh01/status/2124065966913188224",
+    "date": "2026-11-21T09:02:44+00:00",
+    "likes": 4,
+    "comments": 0,
+    "reposts": 2,
+    "impressions": 195,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "negative",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558582+00:00"
   },
   {
     "platform": "instagram",
@@ -87,7 +180,7 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703437+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636814+00:00"
   },
   {
     "platform": "instagram",
@@ -105,7 +198,7 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704714+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638972+00:00"
   },
   {
     "platform": "instagram",
@@ -123,7 +216,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704491+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636686+00:00"
   },
   {
     "platform": "instagram",
@@ -134,14 +227,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2538,
+    "impressions": 2598,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703987+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637809+00:00"
   },
   {
     "platform": "instagram",
@@ -159,7 +252,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703350+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637222+00:00"
   },
   {
     "platform": "instagram",
@@ -170,14 +263,243 @@
     "likes": -1,
     "comments": 2,
     "reposts": 0,
-    "impressions": 2457,
+    "impressions": 2478,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703042+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637485+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "Demo Day is tonight. Builders from 30+ countries show what they built at 9:30 PM IST. Make sure to not miss it.\n#HackGlobal2026 Powered by @Vultr",
+    "url": "https://x.com/PolarisCampus/status/2121940417709228248",
+    "date": "2026-11-15T12:16:33+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 94,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558630+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "HinckleyDev",
+      "url": "https://x.com/HinckleyDev",
+      "twitterUrl": "https://twitter.com/HinckleyDev",
+      "id": "1568162347600019459",
+      "name": "Hinckley 🏀",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2124236129901719552/XzMXpQNO_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1568162347600019459/1795292334",
+      "description": "Elder of the @Ch_JesusChrist 🇳🇬 🇨🇮 | 🏯 Otaku | 🎮 Gamer | 💻 Full-Stack Developer | BYU 🎓 | https://t.co/aq6bl92i9W\nhttps://t.co/THVjDOdPGf",
+      "location": "Ivory Coast",
+      "followers": 1748,
+      "following": 1672,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Sep 09 09:00:44 +0000 2022",
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "linktr.ee/Hinckley19",
+              "expanded_url": "https://linktr.ee/Hinckley19",
+              "indices": [
+                90,
+                113
+              ],
+              "url": "https://t.co/aq6bl92i9W"
+            },
+            {
+              "display_url": "hinckley-mission.vercel.app",
+              "expanded_url": "https://hinckley-mission.vercel.app",
+              "indices": [
+                114,
+                137
+              ],
+              "url": "https://t.co/THVjDOdPGf"
+            }
+          ]
+        },
+        "url": {
+          "urls": [
+            {
+              "display_url": "hinckley-olagunju.vercel.app",
+              "expanded_url": "https://hinckley-olagunju.vercel.app/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/2vueN4xCix"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 38750,
+      "isTranslator": false,
+      "mediaCount": 2060,
+      "statusesCount": 30041,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2127262077404541111"
+      ]
+    },
+    "text": "I'm hacking at HackGlobal 2026, a free online global hackathon on 14-15 Nov, by Polaris School of Technology and powered by Vultr. #HackGlobal2026 https://t.co/XOj6m9Y16V",
+    "url": "https://x.com/HinckleyDev/status/2121610182069260651",
+    "date": "2026-11-14T14:24:19+00:00",
+    "likes": 15,
+    "comments": 3,
+    "reposts": 7,
+    "impressions": 448,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558662+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "🔴 LIVE NOW: What to unlearn to spark a global tech talent revolution.\n\nH.E. Dr. Yousef Al Hammadi and our Founder Mukul Rustagi on the HackGlobal Podcast, while 1,000+ builders hack across 31 countries.\n\nTune in 👇\nhttps://t.co/eGRxywCqCj\n\nCo-powered by @Vultr #HackGlobal",
+    "url": "https://x.com/PolarisCampus/status/2121591653014356325",
+    "date": "2026-11-14T13:10:42+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 119,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558705+00:00"
   },
   {
     "platform": "instagram",
@@ -195,7 +517,439 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.702963+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636467+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "Tabs or spaces? 🥊\n\nOur HackGlobal Discord voted 5 to 1 for spaces. \"Consistency matters, and 4 spaces never let you down.\"\n\nSettle it 👇\n#HackGlobal #DevLife",
+    "url": "https://x.com/PolarisCampus/status/2121551564066476156",
+    "date": "2026-11-14T10:31:24+00:00",
+    "likes": 2,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 45,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558737+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "What does an AI-first future look like for the next generation of builders? 🎙️\n\nH.E. Dr. Yousef Al Hammadi joins Mukul on the HackGlobal Podcast tonight.\n\n🕔 5 PM Dubai · 6:30 PM IST · 2 PM CET\n\n🔗 Link drops at 6:30 PM IST\n@PolarisCampus x @Vultr #HackGlobal https://t.co/Xj8423XtfY",
+    "url": "https://x.com/PolarisCampus/status/2121521014928805998",
+    "date": "2026-11-14T08:30:00+00:00",
+    "likes": 4,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 53,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "negative",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558779+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "We asked HackGlobal builders: what's the first thing you ever built?\n\nBest answer so far:\n\n\"My first HTML website. Took 3 hours to build and 3 days to figure out why it wasn't working. 10/10 developer experience.\"\n\nTomorrow they're demoing products. 📈\n#HackGlobal https://t.co/94Tzbf2Ioa",
+    "url": "https://x.com/PolarisCampus/status/2121513911321252077",
+    "date": "2026-11-14T08:01:46+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 78,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558816+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "What builders are bringing to #HackGlobal this weekend 🛠️\n\n🇮🇳 A voice-first commerce engine for traders, farmers and drivers\n🇰🇪 Civic-tech for real communities\n🇨🇱 Multi-agent workflows on local LLMs\n🇦🇪 An app that rewards clean-up volunteers\n\n36 hours. Let's see them ship. https://t.co/tPSp2DtnGf",
+    "url": "https://x.com/PolarisCampus/status/2121483861507076560",
+    "date": "2026-11-14T06:02:22+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 84,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558861+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "Who's in the room right now 👇\n\n🇮🇳 India 🇳🇬 Nigeria 🇬🇭 Ghana 🇰🇪 Kenya 🇹🇳 Tunisia 🇷🇴 Romania 🇦🇪 UAE 🇲🇾 Malaysia 🇵🇭 Philippines 🇨🇱 Chile 🇺🇸 USA 🇨🇦 Canada\n\nAnd that's just one channel on our Discord.\n\nWhere are you building from? Drop your flag 👇\n#HackGlobal https://t.co/Brk9hmGTTF",
+    "url": "https://x.com/PolarisCampus/status/2121446074212901248",
+    "date": "2026-11-14T03:32:13+00:00",
+    "likes": 3,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 156,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558898+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "PolarisCampus",
+      "url": "https://x.com/PolarisCampus",
+      "twitterUrl": "https://twitter.com/PolarisCampus",
+      "id": "1786288208650633216",
+      "name": "Polaris School of Technology",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1786313802327212032/ObdgdywS_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1786288208650633216/1794411414",
+      "description": "India’s Tech School for the Next Generation",
+      "location": "Bengaluru",
+      "followers": 225,
+      "following": 2,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 03 06:54:48 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "polariscampus.com",
+              "expanded_url": "https://polariscampus.com/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/XaQU8RJD8e"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 36,
+      "isTranslator": false,
+      "mediaCount": 73,
+      "statusesCount": 105,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1966792037132599399"
+      }
+    },
+    "text": "🌍 The HackGlobal build wave just hit Africa and Europe.\n\nIndia has been building since midnight. Now Lagos, Tunis, Berlin and Madrid are clocking in. The Americas are next.\n\nOne weekend. Every time zone. Co-powered by @Vultr ⚡\n#HackGlobal https://t.co/rZxkUVfZB2",
+    "url": "https://x.com/PolarisCampus/status/2121378141226848344",
+    "date": "2026-11-13T23:02:16+00:00",
+    "likes": 4,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 118,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:17.558934+00:00"
   },
   {
     "platform": "instagram",
@@ -206,14 +960,14 @@
     "likes": -1,
     "comments": 3,
     "reposts": 0,
-    "impressions": 3376,
+    "impressions": 3395,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703560+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638586+00:00"
   },
   {
     "platform": "instagram",
@@ -231,7 +985,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703680+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636880+00:00"
   },
   {
     "platform": "instagram",
@@ -249,7 +1003,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703754+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638452+00:00"
   },
   {
     "platform": "instagram",
@@ -267,7 +1021,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703195+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636946+00:00"
   },
   {
     "platform": "instagram",
@@ -285,7 +1039,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704115+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637056+00:00"
   },
   {
     "platform": "instagram",
@@ -296,14 +1050,14 @@
     "likes": -1,
     "comments": 2,
     "reposts": 0,
-    "impressions": 4230,
+    "impressions": 4263,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704643+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638870+00:00"
   },
   {
     "platform": "instagram",
@@ -311,17 +1065,98 @@
     "text": "Your next big idea could be worth $15,000 ⭐️\n\nHackGlobal is back, and this time, the stakes are even bigger!\n\nBuild, experiment, and compete for a $15,000 prize pool across cash, gear, credits, and more. Plus, get a shot at exciting internship opportunities and certificates.\n\nTwo days. A global community of builders. And endless possibilities to create something impactful.\n\n🗓️14-15 November 2026\n\n💻Online\n\n⚡️Powered by Vultr\n\nReady to build for the world? Register now link in bio!\n\n[HackGlobal, global hackathon 2026, online hackathon, coding competition, $15000 prize pool, software development, Al hackathon, student developers, developer community, hackathon prizes, tech internships, coding challenge, programming competition, Vultr, Polaris School of Technology]\n\n#hackglobal #hackathon #coding #developers #polaris",
     "url": "https://www.instagram.com/p/Dfe-14MA2GU/",
     "date": "2026-11-08T14:35:59+00:00",
-    "likes": 434,
+    "likes": 436,
     "comments": 63,
     "reposts": 0,
-    "impressions": 14980,
+    "impressions": 15020,
     "impressions_type": "engagement_estimate_(likes+comments×5)×20",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703514+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637008+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "sarthakguptadev",
+      "url": "https://x.com/sarthakguptadev",
+      "twitterUrl": "https://twitter.com/sarthakguptadev",
+      "id": "1862915072823345153",
+      "name": "Sarthak Gupta",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2120889750907457536/u05-RmxX_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1862915072823345153/1795883397",
+      "description": "18 // tech founder • building https://t.co/yrJ5ZzLUny • coding is cool i guess",
+      "location": "Jammu, India",
+      "followers": 1859,
+      "following": 866,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat Nov 30 17:42:45 +0000 2024",
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "appubot.com",
+              "expanded_url": "http://appubot.com",
+              "indices": [
+                30,
+                53
+              ],
+              "url": "https://t.co/yrJ5ZzLUny"
+            }
+          ]
+        },
+        "url": {
+          "urls": [
+            {
+              "display_url": "sarthakgupta.dev",
+              "expanded_url": "http://sarthakgupta.dev",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/bB3WSOvWz7"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 7524,
+      "isTranslator": false,
+      "mediaCount": 493,
+      "statusesCount": 4913,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2127017988557811829"
+      ],
+      "professional": {
+        "category": [],
+        "professional_type": "Creator",
+        "rest_id": "1912936916900872551"
+      }
+    },
+    "text": "Big news! AppuBot now supports WhatsApp 🎉\n\nAnd also:\n\nGmail, GitHub, Google Calendar, Notion, Google Sheets, Slack, Supabase, Outlook, Perplexity AI, Twitter, Google Drive, Google Docs, HubSpot, Linear, Airtable, SerpApi, Jira, Firecrawl, Tavily, YouTube, Slackbot, Canvas, Bitbucket, Google Tasks, Discord, Figma, Composio Search, Reddit, Cal, Wrike, Exa, Sentry, Snowflake, Hacker News, ElevenLabs, Microsoft Teams, Asana, People Data Labs, Shopify, LinkedIn, Google Maps, OneDrive, DocuSign, Discord Bot, Salesforce, Calendly, Trello, Apollo, Semrush, Mem0, Neon, OpenWeatherMap, PostHog, ClickUp, Brevo, Stripe, Klaviyo, Browserbase, Mailchimp, Attio, Google Meet, Text to PDF, Zoho, Fireflies, Dropbox, Shortcut, Confluence, Freshdesk, Borneo, Mixpanel, Coda, Acculynx, Ahrefs, Affinity, Amplitude, HeyGen, AgencyZoom, Google BigQuery, Microsoft Clarity, Coinbase, Monday, Semantic Scholar, SendGrid, Jungle Scout, Pipedrive, BambooHR, Dynamics 365, Zendesk, Google Photos, LMNT, Meta Ads, ZenRo",
+    "url": "https://x.com/sarthakguptadev/status/2119426138204487924",
+    "date": "2026-11-08T13:45:43+00:00",
+    "likes": 26,
+    "comments": 11,
+    "reposts": 1,
+    "impressions": 7749,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "Lyzr/Agentathon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:54.561712+00:00"
   },
   {
     "platform": "instagram",
@@ -332,14 +1167,14 @@
     "likes": 41,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2014,
+    "impressions": 2025,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704160+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637357+00:00"
   },
   {
     "platform": "instagram",
@@ -357,7 +1192,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704223+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637126+00:00"
   },
   {
     "platform": "instagram",
@@ -368,14 +1203,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2302,
+    "impressions": 2311,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703918+00:00"
+    "scraped_at": "2026-12-01T17:55:10.637298+00:00"
   },
   {
     "platform": "instagram",
@@ -393,7 +1228,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.703624+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638200+00:00"
   },
   {
     "platform": "instagram",
@@ -411,7 +1246,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704070+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638020+00:00"
   },
   {
     "platform": "instagram",
@@ -422,14 +1257,14 @@
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 3905,
+    "impressions": 3913,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704767+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638529+00:00"
   },
   {
     "platform": "instagram",
@@ -447,7 +1282,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704354+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638131+00:00"
   },
   {
     "platform": "instagram",
@@ -465,7 +1300,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704798+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638762+00:00"
   },
   {
     "platform": "instagram",
@@ -476,14 +1311,86 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2974,
+    "impressions": 2981,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704570+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638730+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "Saksham_Tapadia",
+      "url": "https://x.com/Saksham_Tapadia",
+      "twitterUrl": "https://twitter.com/Saksham_Tapadia",
+      "id": "1538021799300018177",
+      "name": "Saksham_Tapadia",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1825110014597435392/XxkZ291l_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1538021799300018177/1727086765",
+      "description": "20 ' 🦾Tech Enthusiast ' Data Science and Analytics Enthusiast 'Leader and Engineer 'Music Lover ' C++, DSA , WebDev, and ML",
+      "location": "Jaipur, Rajasthan, India",
+      "followers": 121,
+      "following": 345,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat Jun 18 04:52:46 +0000 2022",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "linktr.ee/sakshamtapadia",
+              "expanded_url": "https://linktr.ee/sakshamtapadia",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/wrfblUbPBy"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 1399,
+      "isTranslator": false,
+      "mediaCount": 61,
+      "statusesCount": 598,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 144,
+            "name": "Eğitim"
+          }
+        ],
+        "professional_type": "Creator",
+        "rest_id": "1825777854329520415"
+      }
+    },
+    "text": "@Pallab4249 @polaris_code @_1024_m @Hydra_OfMalice @_monu____ @Chief_Colt_Ver1 Great meeting you too",
+    "url": "https://x.com/Saksham_Tapadia/status/2117118407128781263",
+    "date": "2026-11-02T04:55:37+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 135,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480499+00:00"
   },
   {
     "platform": "instagram",
@@ -501,7 +1408,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704405+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638257+00:00"
   },
   {
     "platform": "instagram",
@@ -512,50 +1419,1332 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 3045,
+    "impressions": 3056,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704839+00:00"
+    "scraped_at": "2026-12-01T17:55:10.638644+00:00"
   },
   {
-    "platform": "instagram",
-    "author": "polariscampus",
-    "text": "Think you can always spot a scammer? Well, think again \n\nMeet SmartInbox, built by a Polaris student Soham Pal to help you spot suspicious SMS messages before they catch you off guard.\n\nFrom checking a single text to classifying entire batches of messages, SmartInbox uses machine learning to flag potential spam, estimate how risky a message is, and track spam patterns through analytics. It even lets admins retrain the model as new patterns emerge.\n\nBecause in a world where scam messages can look completely legit, spotting the red flags matters...\n\n[Smartinbox, Soham Pal, spam detection, SMS spam detection, scam message detection, machine learning, Al for cybersecurity, spam classifier, phishing prevention, online scams, digital safety, text classification, spam probability score, machine learning model, SMS fraud detection, cybersecurity tools, spam analytics, Al student project, student innovation, student-built technology, Polaris School of Technology]\n\n#Cybersecurity #MachineLearnin",
-    "url": "https://www.instagram.com/p/DfFMhl7iRWs/",
-    "date": "2026-10-29T14:13:34+00:00",
-    "likes": -1,
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "AndrewDrok",
+      "url": "https://x.com/AndrewDrok",
+      "twitterUrl": "https://twitter.com/AndrewDrok",
+      "id": "1964920653288771584",
+      "name": "Andrii Drok",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2124679608381636608/YS4KEnuz_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1964920653288771584/1795398200",
+      "description": "18 | beat google in my research",
+      "location": "San Francisco, CA",
+      "followers": 45,
+      "following": 81,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Sep 08 05:16:18 +0000 2025",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "andriidrok.com",
+              "expanded_url": "http://andriidrok.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/5eWNIWUxaU"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 355,
+      "isTranslator": false,
+      "mediaCount": 93,
+      "statusesCount": 224,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 958,
+            "name": "Girişimci"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "2076665800912433168"
+      }
+    },
+    "text": "Here is our demo video for Vibecon 2026 \n\nWelcome TruckBuddy, your buddy that helps you during the ride find everything that you will need and get the best response knowing everything about you, your preferences and truck \n\n@emergentlabs #vibecon https://t.co/87EPMtKdJr",
+    "url": "https://x.com/AndrewDrok/status/2114485885186261224",
+    "date": "2026-10-25T22:34:54+00:00",
+    "likes": 4,
     "comments": 0,
     "reposts": 0,
-    "impressions": 50,
-    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
-    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
+    "impressions": 150,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293748+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "zubairzafar",
+      "url": "https://x.com/zubairzafar",
+      "twitterUrl": "https://twitter.com/zubairzafar",
+      "id": "2066200700003168256",
+      "name": "Zubair Zafar",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2066201989873311745/SElPw2r__normal.jpg",
+      "coverPicture": "",
+      "description": "Software Engineer",
+      "location": "San Francisco, CA",
+      "followers": 23,
+      "following": 32,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Jun 14 16:47:57 +0000 2026",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 12,
+      "isTranslator": false,
+      "mediaCount": 4,
+      "statusesCount": 12,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Excited to participate in @emergentlabs #vibecon #vibewithemergent #vibinginthebay https://t.co/TwcuzzTCzD",
+    "url": "https://x.com/zubairzafar/status/2114416461058068779",
+    "date": "2026-10-25T17:59:02+00:00",
+    "likes": 6,
+    "comments": 1,
+    "reposts": 0,
+    "impressions": 116,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293779+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "AndrewDrok",
+      "url": "https://x.com/AndrewDrok",
+      "twitterUrl": "https://twitter.com/AndrewDrok",
+      "id": "1964920653288771584",
+      "name": "Andrii Drok",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2124679608381636608/YS4KEnuz_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1964920653288771584/1795398200",
+      "description": "18 | beat google in my research",
+      "location": "San Francisco, CA",
+      "followers": 45,
+      "following": 81,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Sep 08 05:16:18 +0000 2025",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "andriidrok.com",
+              "expanded_url": "http://andriidrok.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/5eWNIWUxaU"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 355,
+      "isTranslator": false,
+      "mediaCount": 93,
+      "statusesCount": 224,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 958,
+            "name": "Girişimci"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "2076665800912433168"
+      }
+    },
+    "text": "5 am I feel super tired, didn’t sleep for 24 hours \n\nHope that Trackbuddy will go high \n\n@emergentlabs #vibecon https://t.co/AuJr4fuHiM",
+    "url": "https://x.com/AndrewDrok/status/2114330491692433775",
+    "date": "2026-10-25T12:17:26+00:00",
+    "likes": 5,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 354,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293814+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "AndrewDrok",
+      "url": "https://x.com/AndrewDrok",
+      "twitterUrl": "https://twitter.com/AndrewDrok",
+      "id": "1964920653288771584",
+      "name": "Andrii Drok",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2124679608381636608/YS4KEnuz_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1964920653288771584/1795398200",
+      "description": "18 | beat google in my research",
+      "location": "San Francisco, CA",
+      "followers": 45,
+      "following": 81,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Sep 08 05:16:18 +0000 2025",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "andriidrok.com",
+              "expanded_url": "http://andriidrok.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/5eWNIWUxaU"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 355,
+      "isTranslator": false,
+      "mediaCount": 93,
+      "statusesCount": 224,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 958,
+            "name": "Girişimci"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "2076665800912433168"
+      }
+    },
+    "text": "Real tryhards are still awake at 4 am\n\nTruck buddy will be happy to present soon\n\nCheck it out, everything build on @emergentlabs #vibecon https://t.co/a3TGkm0gOs",
+    "url": "https://x.com/AndrewDrok/status/2114316774430867811",
+    "date": "2026-10-25T11:22:55+00:00",
+    "likes": 5,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 388,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293834+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "MahinBharathwaj",
+      "url": "https://x.com/MahinBharathwaj",
+      "twitterUrl": "https://twitter.com/MahinBharathwaj",
+      "id": "2104659451945136128",
+      "name": "Mahin Bharathwaj",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2104659858163372032/rN-cffvN_normal.jpg",
+      "coverPicture": "",
+      "description": "",
+      "location": "",
+      "followers": 2,
+      "following": 1,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Mon Sep 28 19:48:42 +0000 2026",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 9,
+      "isTranslator": false,
+      "mediaCount": 2,
+      "statusesCount": 6,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Youngest at @emergentlabs VibeCon. Team photo, fresh swag and a weekend of building at VibeCon.\n\n@emergentlabs #VIBECON #VIBEWITHEMERGENT #VIBINGINTHEBAY #Contest https://t.co/xO0lWEjfxA",
+    "url": "https://x.com/MahinBharathwaj/status/2114108020867403878",
+    "date": "2026-10-24T21:33:25+00:00",
+    "likes": 8,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 433,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293853+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "DsouzaJovian",
+      "url": "https://x.com/DsouzaJovian",
+      "twitterUrl": "https://twitter.com/DsouzaJovian",
+      "id": "1178205050922881024",
+      "name": "Jovian Shilton Dsouza",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2047673461385084929/9uta-IC2_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1178205050922881024/1794769704",
+      "description": "Robotics and AI Engineer | YT Creator @JoviTechLabs",
+      "location": "Bangalore",
+      "followers": 1563,
+      "following": 1879,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Sep 29 07:09:53 +0000 2019",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "jovitech.dev",
+              "expanded_url": "https://jovitech.dev",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/cy1vHeWrdD"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 1976,
+      "isTranslator": false,
+      "mediaCount": 227,
+      "statusesCount": 1218,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2127798756196458770"
+      ]
+    },
+    "text": "Wish my college was like this.\n\n@polaris_code https://t.co/GgN75Ww6Th",
+    "url": "https://x.com/DsouzaJovian/status/2113897622557839639",
+    "date": "2026-10-24T07:37:22+00:00",
+    "likes": 14,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 654,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480531+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "knotichq",
+      "url": "https://x.com/knotichq",
+      "twitterUrl": "https://twitter.com/knotichq",
+      "id": "2058822427619274752",
+      "name": "Knotic",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2105023279711047680/eVs52R1D_normal.jpg",
+      "coverPicture": "",
+      "description": "",
+      "location": "",
+      "followers": 52,
+      "following": 11,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Mon May 25 08:10:23 +0000 2026",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 45,
+      "isTranslator": false,
+      "mediaCount": 68,
+      "statusesCount": 85,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "@polaris_code @AgoraIO Excited to welcome Amazon Web Services (AWS) as our Technology Partner for Build with @AgoraIO Hackathon! https://t.co/sW1zUZUMe1",
+    "url": "https://x.com/knotichq/status/2113234957003112920",
+    "date": "2026-10-22T11:44:10+00:00",
+    "likes": 4,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 36,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480558+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "knotichq",
+      "url": "https://x.com/knotichq",
+      "twitterUrl": "https://twitter.com/knotichq",
+      "id": "2058822427619274752",
+      "name": "Knotic",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2105023279711047680/eVs52R1D_normal.jpg",
+      "coverPicture": "",
+      "description": "",
+      "location": "",
+      "followers": 52,
+      "following": 11,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Mon May 25 08:10:23 +0000 2026",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 45,
+      "isTranslator": false,
+      "mediaCount": 68,
+      "statusesCount": 85,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Excited to welcome @polaris_code as our Venue Partner for Build with @AgoraIO Hackathon! https://t.co/l04fpVOnrw",
+    "url": "https://x.com/knotichq/status/2113234804217098445",
+    "date": "2026-10-22T11:43:33+00:00",
+    "likes": 3,
+    "comments": 1,
+    "reposts": 0,
+    "impressions": 42,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480580+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "Param3021",
+      "url": "https://x.com/Param3021",
+      "twitterUrl": "https://twitter.com/Param3021",
+      "id": "1083993893786374144",
+      "name": "Parampreet Singh",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1952994177106755585/0fCtQGE8_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1083993893786374144/1774528887",
+      "description": "Building AI products | @OpenAIDevs Codex Ambassador | LLMs • Agents • Edge AI\nFrom model training to production AI systems",
+      "location": "hey@itsparam.in",
+      "followers": 1200,
+      "following": 757,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat Jan 12 07:47:38 +0000 2019",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "itsparam.in",
+              "expanded_url": "https://itsparam.in",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/aNhx3O8Mpv"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 26910,
+      "isTranslator": false,
+      "mediaCount": 501,
+      "statusesCount": 5523,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2121630948035002519"
+      ],
+      "professional": {
+        "category": [],
+        "professional_type": "Creator",
+        "rest_id": "2045568168861519917"
+      }
+    },
+    "text": "@CaptVenk @KushalVijay_ @tushaarmehtaa @OpenAI @polaris_code 🙌",
+    "url": "https://x.com/Param3021/status/2108950721584619753",
+    "date": "2026-10-10T16:00:09+00:00",
+    "likes": 2,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 61,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480606+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "CaptVenk",
+      "url": "https://x.com/CaptVenk",
+      "twitterUrl": "https://twitter.com/CaptVenk",
+      "id": "46359833",
+      "name": "Capt Venkat 🇮🇳",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1463456064054067200/5xh12Awk_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/46359833/1637945070",
+      "description": "Dad. Driver. Assistant. First investor. Co-founder to an 8yo builder.",
+      "location": "Hyderabad, India",
+      "followers": 6449,
+      "following": 3249,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Thu Jun 11 10:30:14 +0000 2009",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "lakshveer.com",
+              "expanded_url": "https://lakshveer.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/tKJkLetL1P"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 68570,
+      "isTranslator": false,
+      "mediaCount": 6460,
+      "statusesCount": 40969,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "We are here. With @KushalVijay_ and @tushaarmehtaa at the @OpenAI Dev Day happening at @polaris_code. https://t.co/50Fr4HAb3g",
+    "url": "https://x.com/CaptVenk/status/2108822054581715059",
+    "date": "2026-10-10T07:28:52+00:00",
+    "likes": 28,
+    "comments": 2,
+    "reposts": 1,
+    "impressions": 2030,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480629+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "me_jckirthi",
+      "url": "https://x.com/me_jckirthi",
+      "twitterUrl": "https://twitter.com/me_jckirthi",
+      "id": "1804906439397289984",
+      "name": "Kirthi JC",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1808742957090066432/tVgjtR2x_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1804906439397289984/1723545284",
+      "description": "Eager to learn new stuff.",
+      "location": "Bangalore,India",
+      "followers": 13,
+      "following": 197,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Jun 23 15:57:04 +0000 2024",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "linktr.ee/jc_kirthi",
+              "expanded_url": "https://linktr.ee/jc_kirthi",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/Woq9LRe07z"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 21,
+      "isTranslator": false,
+      "mediaCount": 1,
+      "statusesCount": 21,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 1055,
+            "name": "Software developer/Programmer/Software engineer"
+          }
+        ],
+        "professional_type": "Creator",
+        "rest_id": "1823258845105340863"
+      }
+    },
+    "text": "@polaris_code   × @AWS  × @WeMakeDevs  was all about building, learning, networking &amp; meeting amazing people. 💻✨\n\nGrateful to the organizers, mentors &amp; everyone who made it memorable! @kunalstwt  @Hiteshdotcom \n\n#Polaris #AWS #WeMakeDevs #Hackathon #BharatBuild https://t.co/jy7XyckUe5",
+    "url": "https://x.com/me_jckirthi/status/2105241123270893636",
+    "date": "2026-09-30T10:19:31+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 60,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480665+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "house404builds",
+      "url": "https://x.com/house404builds",
+      "twitterUrl": "https://twitter.com/house404builds",
+      "id": "2059353194149597184",
+      "name": "FourDevs",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2059369608906440704/JAm9OTQ8_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/2059353194149597184/1779827294",
+      "description": "4 Friends 1 Goal || building. learning. shipping.",
+      "location": "Bengaluru",
+      "followers": 13,
+      "following": 4,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Tue May 26 20:08:20 +0000 2026",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "house404.vercel.app",
+              "expanded_url": "https://house404.vercel.app",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/z6F2nwg0Mz"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 47,
+      "isTranslator": false,
+      "mediaCount": 14,
+      "statusesCount": 41,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Definetely the scenario people(vibecoder) are in...therefore made vibegaurd @ @polaris_code x @truefoundry 's agent that act hacakthon\nDemo on the way\n#agentsthatact",
+    "url": "https://x.com/house404builds/status/2104210430004752508",
+    "date": "2026-09-27T14:03:55+00:00",
+    "likes": 5,
+    "comments": 1,
+    "reposts": 0,
+    "impressions": 104,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480690+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "Antariksh_Ranjn",
+      "url": "https://x.com/Antariksh_Ranjn",
+      "twitterUrl": "https://twitter.com/Antariksh_Ranjn",
+      "id": "1923380066383450112",
+      "name": "Enjin",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1995092470171111424/_7L2CLp8_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1923380066383450112/1747405522",
+      "description": "21 | building @house404builds",
+      "location": "",
+      "followers": 17,
+      "following": 6,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Fri May 16 14:08:48 +0000 2025",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "antariksh-portfolio-lac.vercel.app",
+              "expanded_url": "https://antariksh-portfolio-lac.vercel.app/",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/Z47jpRWhxz"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 153,
+      "isTranslator": false,
+      "mediaCount": 27,
+      "statusesCount": 143,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Arey yeh toh mai hoon🥀🥀🥀\nDemn the sleep is clearly visible....but day well spent @polaris_code × @truefoundry 's agent that act hackathon\nEven though we didnt win but a great event indeed\n#agentsthatact",
+    "url": "https://x.com/Antariksh_Ranjn/status/2104206008478535967",
+    "date": "2026-09-27T13:46:21+00:00",
+    "likes": 3,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 72,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": null,
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:28.480720+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "house404builds",
+      "url": "https://x.com/house404builds",
+      "twitterUrl": "https://twitter.com/house404builds",
+      "id": "2059353194149597184",
+      "name": "FourDevs",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2059369608906440704/JAm9OTQ8_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/2059353194149597184/1779827294",
+      "description": "4 Friends 1 Goal || building. learning. shipping.",
+      "location": "Bengaluru",
+      "followers": 13,
+      "following": 4,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Tue May 26 20:08:20 +0000 2026",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "house404.vercel.app",
+              "expanded_url": "https://house404.vercel.app",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/z6F2nwg0Mz"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 47,
+      "isTranslator": false,
+      "mediaCount": 14,
+      "statusesCount": 41,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Admin was caught in the act at @polaris_code × @truefoundry 's hackathon leave\nSleep is totally visible 👀 shoot your shot's on how terrible he is trying to act out there🤣\n#agentsthatact",
+    "url": "https://x.com/house404builds/status/2104204254982648209",
+    "date": "2026-09-27T13:39:23+00:00",
+    "likes": 5,
+    "comments": 1,
+    "reposts": 0,
+    "impressions": 78,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
     "sentiment": "negative",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.704279+00:00"
+    "scraped_at": "2026-12-01T17:53:28.480749+00:00"
   },
   {
-    "platform": "instagram",
-    "author": "",
-    "text": "",
-    "url": "https://www.instagram.com/explore/tags/polariscampus",
-    "date": "UNKNOWN",
-    "likes": 0,
-    "comments": 0,
-    "reposts": 0,
-    "impressions": 50,
-    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
-    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
-    "sentiment": "neutral",
-    "campaign": null,
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "Andrew_Blumson",
+      "url": "https://x.com/Andrew_Blumson",
+      "twitterUrl": "https://twitter.com/Andrew_Blumson",
+      "id": "2013374421939953664",
+      "name": "Andrew Blumson",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2013375005598302208/IQZLeDKG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/2013374421939953664/1795889545",
+      "description": "@Replit Ambassador UK | Software & Game AI Developer 🚀",
+      "location": "London, England",
+      "followers": 841,
+      "following": 370,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Mon Jan 19 22:14:30 +0000 2026",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "andrewblumson.com",
+              "expanded_url": "http://andrewblumson.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/rrXSw4cPdY"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 11884,
+      "isTranslator": false,
+      "mediaCount": 796,
+      "statusesCount": 3766,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2124190837496053901"
+      ]
+    },
+    "text": "This @Replit game was featured at VibeCon in NYC along with 4 or 5 of my other games.\n\nHave a go - https://t.co/WKmmOpGiFt\n\nThis was the most popular.\n\nQuite a fun build...I like sprites.\n\n#Replit #Sprites #BuildInPublic #GameDev #VibeCon https://t.co/8n5BYnaLT0",
+    "url": "https://x.com/Andrew_Blumson/status/2095280202213462365",
+    "date": "2026-09-02T22:38:23+00:00",
+    "likes": 14,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 652,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.702714+00:00"
+    "scraped_at": "2026-12-01T17:53:35.293881+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "0NoaSj",
+      "url": "https://x.com/0NoaSj",
+      "twitterUrl": "https://twitter.com/0NoaSj",
+      "id": "1536949398210596865",
+      "name": "Noah",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2083097711876726784/eJgEm-1K_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1536949398210596865/1762685215",
+      "description": "🚀 Tech nerd | Space dreamer | Crypto believer\nLiving in Norway, born in 2000\nExploring the universe one blockchain at a time 🌍💫",
+      "location": "Norway",
+      "followers": 254,
+      "following": 380,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Wed Jun 15 05:51:19 +0000 2022",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 1345,
+      "isTranslator": false,
+      "mediaCount": 131,
+      "statusesCount": 900,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2108580742653755581"
+      ]
+    },
+    "text": "Working on a small game in the interactive sci fi adventure and resource management genre\n\nIve been building it in Twine and focusing on choices exploration and survival\n\nWill be submitting it to the #VibeCon2026 campaign soon\n\n@DogelonMars @Commander__APE https://t.co/zbAQ76VTkS",
+    "url": "https://x.com/0NoaSj/status/2088338571833049541",
+    "date": "2026-08-14T18:54:49+00:00",
+    "likes": 12,
+    "comments": 1,
+    "reposts": 3,
+    "impressions": 1643,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293905+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "UnityMarss",
+      "url": "https://x.com/UnityMarss",
+      "twitterUrl": "https://twitter.com/UnityMarss",
+      "id": "1973483297893392386",
+      "name": "ᚢᚾᛁᛏᛁ",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2115196783810793472/8ROOUI6X_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1973483297893392386/1777597688",
+      "description": "don't ask. idk. just building toward Mars. $ELON",
+      "location": "Mars",
+      "followers": 1551,
+      "following": 2602,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Wed Oct 01 20:21:15 +0000 2025",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "dogelonmissioncontrol.grok.me",
+              "expanded_url": "http://dogelonmissioncontrol.grok.me",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/qIyd0R6JFQ"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 40499,
+      "isTranslator": false,
+      "mediaCount": 8650,
+      "statusesCount": 30228,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2125740306717118604"
+      ]
+    },
+    "text": "I cleared \"ELON\" by ANONYMOUS in the VIBECON arcade. Your turn. @dogelonmars $ELON https://t.co/MqSembZGAm #DogelonMars #VibeCon",
+    "url": "https://x.com/UnityMarss/status/2085158588293538213",
+    "date": "2026-08-06T00:18:42+00:00",
+    "likes": 8,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 154,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293924+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "MarSnax",
+      "url": "https://x.com/MarSnax",
+      "twitterUrl": "https://twitter.com/MarSnax",
+      "id": "1242337406579347458",
+      "name": "Marzbar🚀",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2124621822532431872/tfjqfgaL_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1242337406579347458/1787206900",
+      "description": "Official DogelonMars Ambassador. https://t.co/STAgXlCF5d\n\nHome of the world's sweetest tweets! 🍿 🍩 \nAccepting $ELON on X pay soon!",
+      "location": "Dogelon Metaverse",
+      "followers": 1649,
+      "following": 973,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Tue Mar 24 06:28:23 +0000 2020",
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "DogelonMars.com",
+              "expanded_url": "http://DogelonMars.com",
+              "indices": [
+                33,
+                56
+              ],
+              "url": "https://t.co/STAgXlCF5d"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 245161,
+      "isTranslator": false,
+      "mediaCount": 11965,
+      "statusesCount": 68577,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2091680543108702682"
+      ],
+      "professional": {
+        "category": [
+          {
+            "icon_name": "IconBriefcaseStroke",
+            "id": 727,
+            "name": " Alışveriş ve Perakende"
+          }
+        ],
+        "professional_type": "Business",
+        "rest_id": "1756559034772029908"
+      }
+    },
+    "text": "I built \"DOGELONTING\" in the VIBECON arcade — can you clear it? 😂😅🤪\n\n @dogelonmars $ELON https://t.co/PEFEH1EIUD #DogelonMars #VibeCon",
+    "url": "https://x.com/MarSnax/status/2085137451127865534",
+    "date": "2026-08-05T22:54:42+00:00",
+    "likes": 13,
+    "comments": 1,
+    "reposts": 1,
+    "impressions": 193,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293953+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "sommerkamp",
+      "url": "https://x.com/sommerkamp",
+      "twitterUrl": "https://twitter.com/sommerkamp",
+      "id": "37639444",
+      "name": "Deirdre Sommerkamp",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/895680766310580226/lhieOPFT_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/37639444/1776884810",
+      "description": "Replit Ambassador | AI Consulting | Helping businesses redesign work around what AI makes possible.",
+      "location": "Charleston, SC",
+      "followers": 403,
+      "following": 728,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Mon May 04 11:18:51 +0000 2009",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "dsommerkamp.com",
+              "expanded_url": "http://dsommerkamp.com",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/JIwigKt4iy"
+            }
+          ]
+        }
+      },
+      "favouritesCount": 5490,
+      "isTranslator": false,
+      "mediaCount": 441,
+      "statusesCount": 1455,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+        "2123900885248172392"
+      ]
+    },
+    "text": "Still thinking about (and acting on) all the creativity that @Replit makes possible.\n\nThe installations by @volvoxlabs were incredible. \n\n #vibecon https://t.co/6DiXdZ69h0",
+    "url": "https://x.com/sommerkamp/status/2080073635998416906",
+    "date": "2026-07-22T23:32:55+00:00",
+    "likes": 7,
+    "comments": 0,
+    "reposts": 1,
+    "impressions": 229,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:35.293973+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "prasadsawant97",
+      "url": "https://x.com/prasadsawant97",
+      "twitterUrl": "https://twitter.com/prasadsawant97",
+      "id": "813108475",
+      "name": "Prasad Sawant",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1882692843690663936/E0ZgKiva_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/813108475/1737703877",
+      "description": "Senior Developer Advocate @lyzr__ai | Ex-Co-Founder @letsupgrade_in | Building & Scaling Developer Ecosystems 10K to 1.9M+\n\nBuilding @ai_mumbai_ & @ffdg_mumbai",
+      "location": "Navi Mumbai",
+      "followers": 300,
+      "following": 291,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Sep 09 13:11:39 +0000 2012",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 680,
+      "isTranslator": false,
+      "mediaCount": 113,
+      "statusesCount": 419,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "If you are at @emergentlabs  Vibecon this week, next week come to the @lyzr__ai  Agentathon on 25th April at Polaris!\n\nHighly curated crowd (I personally checked every profile), got my LinkedIn restricted twice in a day.\n\nKept a few slots for the builders from Vibecon. Link in comments.",
+    "url": "https://x.com/prasadsawant97/status/2044852339635577110",
+    "date": "2026-04-16T18:56:03+00:00",
+    "likes": 14,
+    "comments": 4,
+    "reposts": 0,
+    "impressions": 566,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:54.560821+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "lyzr__ai",
+      "url": "https://x.com/lyzr__ai",
+      "twitterUrl": "https://twitter.com/lyzr__ai",
+      "id": "1808145452736696321",
+      "name": "Lyzr AI",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2125534732918403072/MRDAz3P1_normal.png",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1808145452736696321/1795601905",
+      "description": "Reimagine enterprise workflows with Agentic AI automation.",
+      "location": "New York City",
+      "followers": 0,
+      "following": 0,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Tue Jul 02 14:27:39 +0000 2024",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 2113,
+      "isTranslator": false,
+      "mediaCount": 478,
+      "statusesCount": 1244,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "Join us at Agentathon on 25 April 2026 at Polaris, Bengaluru, for a day of ideating, building, and shipping the future of AI agents.\n\nWith a prize pool of ₹2,00,000+, it's time to bring your best ideas to life. Powered by Architect by Lyzr. 🚀\n\nRegister Now: https://t.co/5ltSaujqHn\n\nA big shout out to our partners\n@polaris_code | @Logitech | @TheProductfolks | @AICollectiveCo | @Hack_Culture | @qdrant_engine | @TheBuildersC | @__hidevs",
+    "url": "https://x.com/lyzr__ai/status/2044024445476712905",
+    "date": "2026-04-14T12:06:18+00:00",
+    "likes": 42,
+    "comments": 7,
+    "reposts": 5,
+    "impressions": 2486,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "Lyzr/Agentathon",
+    "tags_polaris": "Yes",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:54.560870+00:00"
+  },
+  {
+    "platform": "twitter",
+    "author": {
+      "type": "user",
+      "userName": "prasadsawant97",
+      "url": "https://x.com/prasadsawant97",
+      "twitterUrl": "https://twitter.com/prasadsawant97",
+      "id": "813108475",
+      "name": "Prasad Sawant",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1882692843690663936/E0ZgKiva_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/813108475/1737703877",
+      "description": "Senior Developer Advocate @lyzr__ai | Ex-Co-Founder @letsupgrade_in | Building & Scaling Developer Ecosystems 10K to 1.9M+\n\nBuilding @ai_mumbai_ & @ffdg_mumbai",
+      "location": "Navi Mumbai",
+      "followers": 300,
+      "following": 291,
+      "protected": false,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Sep 09 13:11:39 +0000 2012",
+      "entities": {
+        "description": {}
+      },
+      "favouritesCount": 680,
+      "isTranslator": false,
+      "mediaCount": 113,
+      "statusesCount": 419,
+      "translatorTypeEnum": "none",
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false
+    },
+    "text": "The \"special something\" is here. 🛰️\n\nBengaluru is electric right now with @emergentlabs Vibecon and @ycombinator Startup School setting the pace. To ride that wave to the finish line, we’re hosting the @lyzr__ai  Agentathon the practical finale to a massive week of AI.\n\n🤝 The Room: 500 hand-picked Business Execs, AI Consultants, SMB Founders, Product Managers and Solution Architects and more \n🛠️ The Challenge: Go from Idea ➔ Live URL in 5 hours using @ArchitectByLyzr  \n💰 The Stakes: ₹2,00,000 Prize Pool + Premium @Logitech  MX Gear.\n\n📍 Polaris, Bengaluru | April 25th\n\nLet’s turn the inspiration from Vibecon and the ambition of YC into live, working agents. See you at the sprint! ⚡️\n\nApply now (Vetting is strict): 👉 https://t.co/mhfeGyrlHT 🧵👇",
+    "url": "https://x.com/prasadsawant97/status/2043681199164698697",
+    "date": "2026-04-13T13:22:22+00:00",
+    "likes": 11,
+    "comments": 2,
+    "reposts": 2,
+    "impressions": 527,
+    "impressions_type": "real_twitter_views",
+    "impressions_formula": "viewCount from Twitter API (REAL when available), else likes × 30",
+    "sentiment": "positive",
+    "campaign": "VibeCon",
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:53:54.560920+00:00"
   },
   {
     "platform": "instagram",
@@ -573,7 +2762,7 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.702749+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636298+00:00"
   },
   {
     "platform": "instagram",
@@ -591,7 +2780,25 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:41.702761+00:00"
+    "scraped_at": "2026-12-01T17:55:10.636326+00:00"
+  },
+  {
+    "platform": "instagram",
+    "author": "",
+    "text": "",
+    "url": "https://www.instagram.com/explore/tags/polariscampus",
+    "date": "UNKNOWN",
+    "likes": 0,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 50,
+    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
+    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-01T17:55:10.636337+00:00"
   },
   {
     "platform": "facebook",
@@ -609,6 +2816,6 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-11-30T10:20:58.272683+00:00"
+    "scraped_at": "2026-12-01T17:55:19.637978+00:00"
   }
 ]
