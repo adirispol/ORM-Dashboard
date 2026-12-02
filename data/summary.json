@@ -1,23 +1,21 @@
 {
   "total_mentions": 0,
-  "total_social": 68,
-  "total_combined": 68,
+  "total_social": 34,
+  "total_combined": 34,
   "platforms": {
     "instagram": 33,
-    "twitter": 34,
     "facebook": 1
   },
   "campaigns": {
-    "General": 54,
-    "Lyzr/Agentathon": 2,
-    "VibeCon": 12
+    "Admissions 2026": 1,
+    "General": 33
   },
   "sentiment": {
-    "positive": 42,
-    "neutral": 22,
-    "negative": 4
+    "positive": 20,
+    "neutral": 12,
+    "negative": 2
   },
-  "impressions": 78617,
+  "impressions": 56728,
   "impression_formulas": {
     "linkedin": "reactions × 80  [Polaris formula: LinkedIn hides real impressions]",
     "twitter": "viewCount from Twitter API (REAL when available), else likes × 30",
@@ -28,5 +26,5 @@
     "news": "domain tier: major=8000, regional=3000, blog=800  [estimate]",
     "web": "Google search position × 600 + 400  [visibility estimate]"
   },
-  "last_updated": "2026-12-01T17:57:43.253554+00:00"
+  "last_updated": "2026-12-02T23:11:58.481972+00:00"
 }
