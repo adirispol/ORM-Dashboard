@@ -1,5 +1,5 @@
 {
-  "crawl_time": "2026-12-07T10:22:45.067473+00:00",
+  "crawl_time": "2026-12-08T12:16:01.207519+00:00",
   "total_social": 34,
   "total_mentions": 0,
   "impression_formulas": {
@@ -122,81 +122,81 @@
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:\"Polaris School of Techno",
       "status": "SUCCEEDED",
-      "run_id": "iFiCZHC91Gsx7p2tg",
+      "run_id": "lOynvMZRW38u6IMPB",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/iFiCZHC91Gsx7p2tg"
+      "run_url": "https://console.apify.com/actors/runs/lOynvMZRW38u6IMPB"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#polariscampus OR @polari",
       "status": "SUCCEEDED",
-      "run_id": "QK7NAcxSmZazad1CC",
+      "run_id": "wvGbNsNUKadJN4cIz",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/QK7NAcxSmZazad1CC"
+      "run_url": "https://console.apify.com/actors/runs/wvGbNsNUKadJN4cIz"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#VibeCon OR #VibeCon2025 ",
       "status": "SUCCEEDED",
-      "run_id": "kmLIqBxWSUkE4H6nH",
+      "run_id": "Pq1jVNirkWrzr4H6t",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/kmLIqBxWSUkE4H6nH"
+      "run_url": "https://console.apify.com/actors/runs/Pq1jVNirkWrzr4H6t"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:Agentathon Polaris OR Lyz",
       "status": "SUCCEEDED",
-      "run_id": "698sK7NsVReHPPBdk",
+      "run_id": "94JcjjeiDnus0f69A",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/698sK7NsVReHPPBdk"
+      "run_url": "https://console.apify.com/actors/runs/94JcjjeiDnus0f69A"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:GSoC 2025 Polaris",
       "status": "SUCCEEDED",
-      "run_id": "A669lOeW3b1JC8eoG",
+      "run_id": "2XkEnmpvmO9jTfv1X",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/A669lOeW3b1JC8eoG"
+      "run_url": "https://console.apify.com/actors/runs/2XkEnmpvmO9jTfv1X"
     },
     {
       "actor": "apify~instagram-scraper",
       "label": "Instagram",
       "status": "SUCCEEDED",
-      "run_id": "vQX2zemdOK2FBAzyz",
+      "run_id": "HnkTEShtCnlS9mw9L",
       "items_raw": 33,
-      "run_url": "https://console.apify.com/actors/runs/vQX2zemdOK2FBAzyz"
+      "run_url": "https://console.apify.com/actors/runs/HnkTEShtCnlS9mw9L"
     },
     {
       "actor": "apify~facebook-pages-scraper",
       "label": "Facebook",
       "status": "SUCCEEDED",
-      "run_id": "QJbD5aFZN24QAOrEQ",
+      "run_id": "3MdiA3laAnBctURk3",
       "items_raw": 1,
-      "run_url": "https://console.apify.com/actors/runs/QJbD5aFZN24QAOrEQ"
+      "run_url": "https://console.apify.com/actors/runs/3MdiA3laAnBctURk3"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:Polaris School of Technol",
       "status": "SUCCEEDED",
-      "run_id": "lpI3elk4KtgqD1B7T",
+      "run_id": "34BVBOSjlMy5Ldoga",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/lpI3elk4KtgqD1B7T"
+      "run_url": "https://console.apify.com/actors/runs/34BVBOSjlMy5Ldoga"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:PST Bangalore Polaris",
       "status": "SUCCEEDED",
-      "run_id": "j8NXsNrF8nPINzM72",
+      "run_id": "MUtgOOViFdeX7uMCo",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/j8NXsNrF8nPINzM72"
+      "run_url": "https://console.apify.com/actors/runs/MUtgOOViFdeX7uMCo"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:VibeCon Polaris",
       "status": "SUCCEEDED",
-      "run_id": "V8pcN9Bk99ow90qTa",
+      "run_id": "5g0zGS5eDmaQeTLv6",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/V8pcN9Bk99ow90qTa"
+      "run_url": "https://console.apify.com/actors/runs/5g0zGS5eDmaQeTLv6"
     },
     {
       "actor": "apify~quora-scraper",

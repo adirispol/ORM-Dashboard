@@ -4667,5 +4667,26 @@
     },
     "impressions": 51065,
     "scraped_at": "2026-12-07T10:22:45.063907+00:00"
+  },
+  {
+    "date": "2026-12-08",
+    "social_posts": 34,
+    "mentions": 0,
+    "total": 34,
+    "by_platform": {
+      "instagram": 33,
+      "facebook": 1
+    },
+    "by_campaign": {
+      "General": 33,
+      "Admissions 2026": 1
+    },
+    "sentiment": {
+      "positive": 19,
+      "neutral": 13,
+      "negative": 2
+    },
+    "impressions": 50104,
+    "scraped_at": "2026-12-08T12:16:01.204568+00:00"
   }
 ]
