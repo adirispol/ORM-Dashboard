@@ -10,11 +10,11 @@
     "General": 34
   },
   "sentiment": {
-    "positive": 20,
-    "neutral": 13,
+    "positive": 19,
+    "neutral": 14,
     "negative": 1
   },
-  "impressions": 61976,
+  "impressions": 62908,
   "impression_formulas": {
     "linkedin": "reactions × 80  [Polaris formula: LinkedIn hides real impressions]",
     "twitter": "viewCount from Twitter API (REAL when available), else likes × 30",
@@ -25,5 +25,5 @@
     "news": "domain tier: major=8000, regional=3000, blog=800  [estimate]",
     "web": "Google search position × 600 + 400  [visibility estimate]"
   },
-  "last_updated": "2026-12-13T14:53:53.618692+00:00"
+  "last_updated": "2026-12-14T16:11:38.331888+00:00"
 }
