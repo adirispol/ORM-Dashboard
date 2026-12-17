@@ -1,6 +1,6 @@
 {
-  "crawl_time": "2026-12-16T12:47:53.908786+00:00",
-  "total_social": 6,
+  "crawl_time": "2026-12-17T07:41:53.646806+00:00",
+  "total_social": 34,
   "total_mentions": 0,
   "impression_formulas": {
     "linkedin": "reactions × 80  [Polaris formula: LinkedIn hides real impressions]",
@@ -122,77 +122,81 @@
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:\"Polaris School of Techno",
       "status": "SUCCEEDED",
-      "run_id": "sL6dFKu8YPhYvot5i",
+      "run_id": "TOSdJ8CwLe1dnwQET",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/sL6dFKu8YPhYvot5i"
+      "run_url": "https://console.apify.com/actors/runs/TOSdJ8CwLe1dnwQET"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#polariscampus OR @polari",
       "status": "SUCCEEDED",
-      "run_id": "lGxwkFBxcungvavcn",
+      "run_id": "awvagDa54kYajaGmS",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/lGxwkFBxcungvavcn"
+      "run_url": "https://console.apify.com/actors/runs/awvagDa54kYajaGmS"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:#VibeCon OR #VibeCon2025 ",
       "status": "SUCCEEDED",
-      "run_id": "knWLsbBuJCfNT2xf1",
+      "run_id": "riCZQ0gYIWv4lGcWU",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/knWLsbBuJCfNT2xf1"
+      "run_url": "https://console.apify.com/actors/runs/riCZQ0gYIWv4lGcWU"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:Agentathon Polaris OR Lyz",
       "status": "SUCCEEDED",
-      "run_id": "3YtGln2FrDeXzJe3v",
+      "run_id": "2Ojx80DQUyazSIRTw",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/3YtGln2FrDeXzJe3v"
+      "run_url": "https://console.apify.com/actors/runs/2Ojx80DQUyazSIRTw"
     },
     {
       "actor": "apidojo~tweet-scraper",
       "label": "Twitter:GSoC 2025 Polaris",
       "status": "SUCCEEDED",
-      "run_id": "5bo4xeoNIpSW8a6cW",
+      "run_id": "iaiBpvZenhdkK6cIz",
       "items_raw": 10,
-      "run_url": "https://console.apify.com/actors/runs/5bo4xeoNIpSW8a6cW"
+      "run_url": "https://console.apify.com/actors/runs/iaiBpvZenhdkK6cIz"
     },
     {
       "actor": "apify~instagram-scraper",
       "label": "Instagram",
       "status": "SUCCEEDED",
-      "run_id": "LANrwzlW3UK8xo30O",
-      "items_raw": 5,
-      "run_url": "https://console.apify.com/actors/runs/LANrwzlW3UK8xo30O"
+      "run_id": "fz1EhFWH2dVQb9Wd5",
+      "items_raw": 33,
+      "run_url": "https://console.apify.com/actors/runs/fz1EhFWH2dVQb9Wd5"
     },
     {
       "actor": "apify~facebook-pages-scraper",
       "label": "Facebook",
       "status": "SUCCEEDED",
-      "run_id": "6fDv8Dmo76fD4j9qE",
+      "run_id": "UNu9Nna9hItLySr7o",
       "items_raw": 1,
-      "run_url": "https://console.apify.com/actors/runs/6fDv8Dmo76fD4j9qE"
+      "run_url": "https://console.apify.com/actors/runs/UNu9Nna9hItLySr7o"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:Polaris School of Technol",
       "status": "SUCCEEDED",
-      "run_id": "feoxllv6tPGadeFND",
+      "run_id": "lxa8XQMq5n3w2UepZ",
       "items_raw": 0,
-      "run_url": "https://console.apify.com/actors/runs/feoxllv6tPGadeFND"
+      "run_url": "https://console.apify.com/actors/runs/lxa8XQMq5n3w2UepZ"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:PST Bangalore Polaris",
-      "status": "ABORTED",
-      "items": 0
+      "status": "SUCCEEDED",
+      "run_id": "nhZXwcsvtZqNiopPe",
+      "items_raw": 0,
+      "run_url": "https://console.apify.com/actors/runs/nhZXwcsvtZqNiopPe"
     },
     {
       "actor": "trudax~reddit-scraper",
       "label": "Reddit:VibeCon Polaris",
-      "status": "FAILED_TO_START",
-      "items": 0
+      "status": "SUCCEEDED",
+      "run_id": "jeVLmz7i5McgTFPsx",
+      "items_raw": 0,
+      "run_url": "https://console.apify.com/actors/runs/jeVLmz7i5McgTFPsx"
     },
     {
       "actor": "apify~quora-scraper",
