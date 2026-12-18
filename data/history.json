@@ -4870,5 +4870,25 @@
     },
     "impressions": 56003,
     "scraped_at": "2026-12-17T07:41:53.644294+00:00"
+  },
+  {
+    "date": "2026-12-18",
+    "social_posts": 34,
+    "mentions": 0,
+    "total": 34,
+    "by_platform": {
+      "instagram": 33,
+      "facebook": 1
+    },
+    "by_campaign": {
+      "General": 34
+    },
+    "sentiment": {
+      "positive": 17,
+      "neutral": 16,
+      "negative": 1
+    },
+    "impressions": 61273,
+    "scraped_at": "2026-12-18T07:03:14.439940+00:00"
   }
 ]
