@@ -8,14 +8,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 1045,
+    "impressions": 1231,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371358+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069114+00:00"
   },
   {
     "platform": "instagram",
@@ -33,7 +33,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.370996+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068624+00:00"
   },
   {
     "platform": "instagram",
@@ -44,14 +44,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2781,
+    "impressions": 2847,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371150+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070327+00:00"
   },
   {
     "platform": "instagram",
@@ -69,7 +69,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371071+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068825+00:00"
   },
   {
     "platform": "instagram",
@@ -80,14 +80,14 @@
     "likes": -1,
     "comments": 2,
     "reposts": 0,
-    "impressions": 4172,
+    "impressions": 4407,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371246+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069331+00:00"
   },
   {
     "platform": "instagram",
@@ -105,7 +105,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371618+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068739+00:00"
   },
   {
     "platform": "instagram",
@@ -116,14 +116,14 @@
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 2950,
+    "impressions": 3017,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372582+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069671+00:00"
   },
   {
     "platform": "instagram",
@@ -134,14 +134,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 4249,
+    "impressions": 4340,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373091+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071150+00:00"
   },
   {
     "platform": "instagram",
@@ -152,14 +152,14 @@
     "likes": -1,
     "comments": 5,
     "reposts": 0,
-    "impressions": 5805,
+    "impressions": 5856,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371440+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069426+00:00"
   },
   {
     "platform": "instagram",
@@ -177,7 +177,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373213+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068973+00:00"
   },
   {
     "platform": "instagram",
@@ -188,14 +188,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 4661,
+    "impressions": 4737,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371525+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069219+00:00"
   },
   {
     "platform": "instagram",
@@ -213,7 +213,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.370891+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068500+00:00"
   },
   {
     "platform": "instagram",
@@ -224,14 +224,14 @@
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 6439,
+    "impressions": 6513,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372485+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070434+00:00"
   },
   {
     "platform": "instagram",
@@ -249,7 +249,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372102+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070239+00:00"
   },
   {
     "platform": "instagram",
@@ -260,14 +260,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 6609,
+    "impressions": 6662,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371923+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070908+00:00"
   },
   {
     "platform": "instagram",
@@ -285,7 +285,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372288+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069891+00:00"
   },
   {
     "platform": "instagram",
@@ -296,14 +296,14 @@
     "likes": -1,
     "comments": 2,
     "reposts": 0,
-    "impressions": 4287,
+    "impressions": 4300,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372177+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069758+00:00"
   },
   {
     "platform": "instagram",
@@ -321,7 +321,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": "Upgrad",
-    "scraped_at": "2026-12-25T07:57:14.372398+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070149+00:00"
   },
   {
     "platform": "instagram",
@@ -332,14 +332,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 6971,
+    "impressions": 6978,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371866+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070840+00:00"
   },
   {
     "platform": "instagram",
@@ -350,14 +350,14 @@
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 5718,
+    "impressions": 5726,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373340+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070714+00:00"
   },
   {
     "platform": "instagram",
@@ -375,7 +375,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372917+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070032+00:00"
   },
   {
     "platform": "instagram",
@@ -393,7 +393,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373582+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071818+00:00"
   },
   {
     "platform": "instagram",
@@ -411,7 +411,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.371758+00:00"
+    "scraped_at": "2026-12-26T07:40:06.070591+00:00"
   },
   {
     "platform": "instagram",
@@ -422,14 +422,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2899,
+    "impressions": 2907,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "positive",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372025+00:00"
+    "scraped_at": "2026-12-26T07:40:06.069552+00:00"
   },
   {
     "platform": "instagram",
@@ -440,14 +440,14 @@
     "likes": -1,
     "comments": 23,
     "reposts": 0,
-    "impressions": 4820,
+    "impressions": 4829,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": "Upgrad",
-    "scraped_at": "2026-12-25T07:57:14.373692+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071944+00:00"
   },
   {
     "platform": "instagram",
@@ -458,14 +458,14 @@
     "likes": -1,
     "comments": 1,
     "reposts": 0,
-    "impressions": 3770,
+    "impressions": 3775,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373789+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071026+00:00"
   },
   {
     "platform": "instagram",
@@ -483,7 +483,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372705+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071662+00:00"
   },
   {
     "platform": "instagram",
@@ -494,14 +494,14 @@
     "likes": -1,
     "comments": 0,
     "reposts": 0,
-    "impressions": 2415,
+    "impressions": 2418,
     "impressions_type": "real_instagram_video_views",
     "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
     "sentiment": "neutral",
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.372799+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071272+00:00"
   },
   {
     "platform": "instagram",
@@ -519,7 +519,7 @@
     "campaign": null,
     "tags_polaris": "Yes",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373013+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071520+00:00"
   },
   {
     "platform": "instagram",
@@ -537,43 +537,7 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.373450+00:00"
-  },
-  {
-    "platform": "instagram",
-    "author": "",
-    "text": "",
-    "url": "https://www.instagram.com/explore/tags/polariscampus",
-    "date": "UNKNOWN",
-    "likes": 0,
-    "comments": 0,
-    "reposts": 0,
-    "impressions": 50,
-    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
-    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
-    "sentiment": "neutral",
-    "campaign": null,
-    "tags_polaris": "No",
-    "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.370728+00:00"
-  },
-  {
-    "platform": "instagram",
-    "author": "",
-    "text": "",
-    "url": "https://www.instagram.com/explore/tags/vibecon",
-    "date": "UNKNOWN",
-    "likes": 0,
-    "comments": 0,
-    "reposts": 0,
-    "impressions": 50,
-    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
-    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
-    "sentiment": "neutral",
-    "campaign": null,
-    "tags_polaris": "No",
-    "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.370758+00:00"
+    "scraped_at": "2026-12-26T07:40:06.071400+00:00"
   },
   {
     "platform": "instagram",
@@ -591,7 +555,43 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:14.370768+00:00"
+    "scraped_at": "2026-12-26T07:40:06.068269+00:00"
+  },
+  {
+    "platform": "instagram",
+    "author": "",
+    "text": "",
+    "url": "https://www.instagram.com/explore/tags/vibecon",
+    "date": "UNKNOWN",
+    "likes": 0,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 50,
+    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
+    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-26T07:40:06.068303+00:00"
+  },
+  {
+    "platform": "instagram",
+    "author": "",
+    "text": "",
+    "url": "https://www.instagram.com/explore/tags/polariscampus",
+    "date": "UNKNOWN",
+    "likes": 0,
+    "comments": 0,
+    "reposts": 0,
+    "impressions": 50,
+    "impressions_type": "engagement_estimate_(likes+comments×5)×20",
+    "impressions_formula": "videoViewCount (REAL for videos), else (likes + comments×5) × 20",
+    "sentiment": "neutral",
+    "campaign": null,
+    "tags_polaris": "No",
+    "competitor": null,
+    "scraped_at": "2026-12-26T07:40:06.068329+00:00"
   },
   {
     "platform": "facebook",
@@ -609,6 +609,6 @@
     "campaign": null,
     "tags_polaris": "No",
     "competitor": null,
-    "scraped_at": "2026-12-25T07:57:23.542372+00:00"
+    "scraped_at": "2026-12-26T07:40:15.301790+00:00"
   }
 ]
