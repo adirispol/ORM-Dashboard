@@ -5150,5 +5150,28 @@
     },
     "impressions": 80696,
     "scraped_at": "2026-12-31T08:26:54.029717+00:00"
+  },
+  {
+    "date": "2027-01-01",
+    "social_posts": 71,
+    "mentions": 0,
+    "total": 71,
+    "by_platform": {
+      "instagram": 33,
+      "twitter": 37,
+      "facebook": 1
+    },
+    "by_campaign": {
+      "General": 54,
+      "VibeCon": 12,
+      "Lyzr/Agentathon": 5
+    },
+    "sentiment": {
+      "positive": 42,
+      "neutral": 26,
+      "negative": 3
+    },
+    "impressions": 99827,
+    "scraped_at": "2027-01-01T08:50:03.354785+00:00"
   }
 ]
