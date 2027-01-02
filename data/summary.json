@@ -1,23 +1,20 @@
 {
   "total_mentions": 0,
-  "total_social": 71,
-  "total_combined": 71,
+  "total_social": 34,
+  "total_combined": 34,
   "platforms": {
     "instagram": 33,
-    "twitter": 37,
     "facebook": 1
   },
   "campaigns": {
-    "General": 54,
-    "VibeCon": 12,
-    "Lyzr/Agentathon": 5
+    "General": 34
   },
   "sentiment": {
-    "positive": 42,
-    "neutral": 26,
-    "negative": 3
+    "positive": 16,
+    "neutral": 17,
+    "negative": 1
   },
-  "impressions": 99827,
+  "impressions": 87861,
   "impression_formulas": {
     "linkedin": "reactions × 80  [Polaris formula: LinkedIn hides real impressions]",
     "twitter": "viewCount from Twitter API (REAL when available), else likes × 30",
@@ -28,5 +25,5 @@
     "news": "domain tier: major=8000, regional=3000, blog=800  [estimate]",
     "web": "Google search position × 600 + 400  [visibility estimate]"
   },
-  "last_updated": "2027-01-01T08:50:03.349260+00:00"
+  "last_updated": "2027-01-02T08:13:33.508795+00:00"
 }

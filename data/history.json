@@ -5173,5 +5173,25 @@
     },
     "impressions": 99827,
     "scraped_at": "2027-01-01T08:50:03.354785+00:00"
+  },
+  {
+    "date": "2027-01-02",
+    "social_posts": 34,
+    "mentions": 0,
+    "total": 34,
+    "by_platform": {
+      "instagram": 33,
+      "facebook": 1
+    },
+    "by_campaign": {
+      "General": 34
+    },
+    "sentiment": {
+      "positive": 16,
+      "neutral": 17,
+      "negative": 1
+    },
+    "impressions": 87861,
+    "scraped_at": "2027-01-02T08:13:33.511210+00:00"
   }
 ]
